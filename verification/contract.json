@@ -1,0 +1,8 @@
+{
+  "scope": "固定 4096 字节页，单页钉住、修改及原子整文件写回。仅用于小文件且要求外部独占。",
+  "domain": "四页与前后越界索引，额外检查末页截断。",
+  "mutant": [
+    "    if p.id >= 0 || data.len % 4096 != 0 || id < 0 || id >= data.len / 4096 { return false; }",
+    "    if p.id >= 0 || data.len % 4096 != 0 || id < 0 || id + 1 >= data.len / 4096 { return false; }"
+  ]
+}
