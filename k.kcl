@@ -1,6 +1,6 @@
 package {
     name = "storage_pager"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0662 K 分页文件 (数据与存储 / 存储引擎)"
